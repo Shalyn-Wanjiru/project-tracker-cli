@@ -104,4 +104,4 @@ Run any command with `-v` to see debug logs (file loads/saves, skipped records).
 
 ## Git workflow
 
-Work was done on feature branches (e.g. `feature/models`, `feature/cli`) and merged into `main` via pull requests.
+Changes are made on feature branches and merged into `main` via pull requests.
